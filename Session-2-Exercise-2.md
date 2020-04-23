@@ -1,8 +1,8 @@
 ****Objective:**** Add the static chart created in Exercise xxx to a Shiny app and make it interactive. First you will add the static plot and after that you will make change depending on some user input.
 
 * Open the empty_shiny_app.R script
-* Load the packages you need to read, manipulate and visualise the data plus shiny in the global part of the script.
-* Read in the datasets used for the visualisation in the global part of the script
+* Load the packages you need to read, manipulate and visualise the data plus shiny in the global part of the script. Use the ones you used in Exercise xxx.
+* Read in the datasets used for the visualisation in the global part of the script. Again you can reuse the code you used in Exercise xxx.
 * Add the code that creates the static plot to a renderPlot function in the server side. Your code should look something like this:
 `output$static_plot <- renderPlot({include here the code that creates the chart})`
 * Now you can show this plot on the UI side using plotOutput("name of output"):
