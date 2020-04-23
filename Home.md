@@ -19,6 +19,6 @@ May 28th, 2020
 * ****15.15 – 15.30 Break (no video stream, but allow chat)****
 
 ### Concluding session (MA, AB, JV)
-15.30 - 16.00 Recap and discussion based on participant questions (Video lecture)
+* 15.30 - 16.00 Recap and discussion based on participant questions (Video lecture)
 
 
