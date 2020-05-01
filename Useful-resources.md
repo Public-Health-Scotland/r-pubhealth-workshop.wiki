@@ -13,6 +13,7 @@
 
 ## Shiny
 * [Shiny official site](https://shiny.rstudio.com/)
+* [Shiny Cheat Sheet](https://shiny.rstudio.com/images/shiny-cheatsheet.pdf)
 * [Shiny - Tutorial ](http://shiny.rstudio.com/tutorial/)
 * [Stackoverflow - Shiny](https://stackoverflow.com/questions/tagged/shiny)
 * [Mastering Shiny book](https://mastering-shiny.org/)
