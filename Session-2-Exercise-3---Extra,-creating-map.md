@@ -1,0 +1,1 @@
+look at something like https://github.com/Swirrl/sg-training-material/wiki/Day-2-Exercise-5-Adding-our-choropleth-to-a-shiny-app
