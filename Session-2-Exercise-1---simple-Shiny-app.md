@@ -1,7 +1,10 @@
-****Objective:**** Create a simple Shiny application. Add the "st_rates_by_ethnicity_age_dep_2011.csv" to the app and create a table and a title showing a subset of this dataset.
+****Objective:**** Create a simple Shiny application. Add the "st_rates_by_ethnicity_age_dep_2011.csv" to the app and create a table and a title showing a subset of this dataset based on ethnicity.
 
-### Step by step instructions
-* Create a folder for your app. Inside this folder create a folder called "data" and copy there the file "st_rates_by_ethnicity_age_dep_2011.csv" found in the [data folder](https://github.com/jvillacampa/r-pubhealth-workshop/tree/master/data).
+### Introduction to the dataset
+st_rates_by_ethnicity_age_dep_2011 is a dataset based on Census data. It includes standardizes rates on self-rated health for different ethnicities split by age group and SIMD deprivation quintile. The standardizes rates refer to two measures of self-rated health: poor general health and limiting long-term illness.
+
+### Detailed instructions
+* Create a folder for your app. Inside this folder create a folder called "data" and copy there the file "st_rates_by_ethnicity_age_dep_2011.csv" found in the [data folder](https://github.com/ScotPHO/r-pubhealth-workshop/tree/master/data).
 * Open the empty_shiny_app.R script and save it with a different name inside your app folder.
 * Load the packages dplyr, readr and shiny in the global section.
 * The empty script already contains the structure a Shiny app has: ui (user interface), server (where calculations and charts go), global (packages, functions, datasets). At the end of the script you will see the command to run the app:
