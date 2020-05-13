@@ -3,7 +3,7 @@
 ### Step by step instructions
 * Create a folder for your app. Inside this folder create a folder called "data" and copy there the file "st_rates_by_ethnicity_age_dep_2011.csv" found in the [data folder](https://github.com/jvillacampa/r-pubhealth-workshop/tree/master/data).
 * Open the empty_shiny_app.R script and save it with a different name inside your app folder.
-* Load the packages ggplot, dplyr, readr and shiny in the global section.
+* Load the packages dplyr, readr and shiny in the global section.
 * The empty script already contains the structure a Shiny app has: ui (user interface), server (where calculations and charts go), global (packages, functions, datasets). At the end of the script you will see the command to run the app:
 `shinyApp(ui = ui, server = server)`
 * You can click the Run App button in the top right corner of the script to view the app.
