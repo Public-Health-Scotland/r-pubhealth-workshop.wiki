@@ -21,8 +21,8 @@
 * And now tell Shiny what you want to do with the data. For example add a table with first few columns:
 `output$table <- renderTable({ head(ethinicity_filtered ) })`
 * And create a title for the table:
-`output$table_title<- renderText({ paste0("Data for the ethnicity ", ethinicity_chosen ) })`
+`output$table_title<- renderText({ paste0("Data for the ethnicity ", ethnicity_chosen) })`
 * Now this codes run when you press Run app, but it's not showing anywhere, becauce it needs instruction to where to put it in the user interface. Go to the user interface and add:
-h2(textOutput("table_title")), tableOutput("table")
-* Run app and hopefully this should show what you wanted!
+`h2(textOutput("table_title")), tableOutput("table")`
+* Run app and hopefully this should show what you wanted.
 * If you get stuck a script with a this exercise "solved" can be found in the exercises folder.
