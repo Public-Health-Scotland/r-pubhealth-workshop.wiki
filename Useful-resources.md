@@ -2,7 +2,14 @@
 * [Measuring health inequalities page in the ScotPHO's website](https://www.scotpho.org.uk/comparative-health/measuring-inequalities/)
 * [SocEpi R package](https://github.com/m-allik/SocEpi)
 
-## Open data
+
+## Data sources used for Session 1
+
+* [ONS Age-standardized rates template](http://www.ons.gov.uk/ons/guide-method/user-guidance/health-and-life-events/age-standardised-mortality-rate-calculation-template-using-the-2013-esp.xls)
+* [NRS Vital Events Reference Tables 2012](https://www.nrscotland.gov.uk/statistics-and-data/statistics/statistics-by-theme/vital-events/general-publications/vital-events-reference-tables/2012/section-5-deaths)
+* [NRS Population Estimates, Time Series Data](https://www.nrscotland.gov.uk/statistics-and-data/statistics/statistics-by-theme/population/population-estimates/mid-year-population-estimates/population-estimates-time-series-data)
+
+## Open data on health in Scotland
 * [Scottish Government open data platform](https://statistics.gov.scot/home)
 * [UK open data platform](https://data.gov.uk)
 * [PHS open data platform](https://www.opendata.nhs.scot/)
@@ -10,6 +17,7 @@
 * [ScotPHO's public health profiles](https://scotland.shinyapps.io/ScotPHO_profiles_tool/)
 
 ## R
+Spencer Graves Sundar Dorai-Raj Romain Francois "sos: Searching Help Pages of R Packages" The R Journal, vol. 1/2 (2009), pp. 56-59
 
 ## Shiny
 * [Shiny official site](https://shiny.rstudio.com/)
@@ -21,7 +29,7 @@
 * [Principles of reactivity](https://cdn.rawgit.com/rstudio/reactivity-tutorial/master/slides.html#/welcome)
 * [Best practices for Shiny apps development ](https://jasdumas.github.io/2016-05-14-best-practices-for-shiny-dev/)
 
-### Extra packages
+### Extra packages for Shiny
 * [Shinythemes - styles for apps](https://rstudio.github.io/shinythemes/)
 * [Shinyalert - for popups ](https://cran.r-project.org/web/packages/shinyalert/vignettes/shinyalert.html)
 * [shinyjs: perform common JavaScript operations in Shiny apps using plain R code ](http://deanattali.com/2015/04/23/shinyjs-r-package/)
