@@ -1,7 +1,6 @@
 ## Health inequalities
 * [Measuring health inequalities page in the ScotPHO's website](https://www.scotpho.org.uk/comparative-health/measuring-inequalities/)
-* [SocEpi R package](https://github.com/m-allik/SocEpi)
-
+* [Moreno-Betancur M, et al (2015). Epidemiology. 26(4):518–27.](https://doi.org/10.1097/EDE.0000000000000311)
 
 ## Data sources used for Session 1
 
@@ -16,8 +15,12 @@
 * [PHE public health profiles](https://fingertips.phe.org.uk/)
 * [ScotPHO's public health profiles](https://scotland.shinyapps.io/ScotPHO_profiles_tool/)
 
-## R
-Spencer Graves Sundar Dorai-Raj Romain Francois "sos: Searching Help Pages of R Packages" The R Journal, vol. 1/2 (2009), pp. 56-59
+## Help in R
+* [Metacran](https://www.r-pkg.org/)
+* [Crantastic!](https://crantastic.org/)
+* [RDRR](https://rdrr.io/)
+* Spencer Graves Sundar Dorai-Raj Romain Francois "sos: Searching Help Pages of R Packages" The R Journal, vol. 1/2 (2009), pp. 56-59
+
 
 ## Shiny
 * [Shiny official site](https://shiny.rstudio.com/)
