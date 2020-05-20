@@ -1,6 +1,8 @@
 ## Health inequalities
 * [Measuring health inequalities page in the ScotPHO's website](https://www.scotpho.org.uk/comparative-health/measuring-inequalities/)
-* [Moreno-Betancur M, et al (2015). Epidemiology. 26(4):518–27.](https://doi.org/10.1097/EDE.0000000000000311)
+* [Moreno-Betancur, M., et al (2015) Epidemiology. 26(4):518–27.](https://doi.org/10.1097/EDE.0000000000000311)
+* [Regidor, E. (2004) Journal of Epidemiology & Community Health. 58:900-903.](http://dx.doi.org/10.1136/jech.2004.023036)
+* [Harper, S., et al (2010) The Milbank Quarterly. 88:4-29.](https://doi.org/10.1111/j.1468-0009.2010.00587.x)
 
 ## Data sources used for Session 1
 
