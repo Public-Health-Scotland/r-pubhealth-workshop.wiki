@@ -17,12 +17,11 @@
 * [PHE public health profiles](https://fingertips.phe.org.uk/)
 * [ScotPHO's public health profiles](https://scotland.shinyapps.io/ScotPHO_profiles_tool/)
 
-## Help in R
+## Finding R packages
 * [Metacran](https://www.r-pkg.org/)
 * [Crantastic!](https://crantastic.org/)
 * [RDRR](https://rdrr.io/)
-* Spencer Graves Sundar Dorai-Raj Romain Francois "sos: Searching Help Pages of R Packages" The R Journal, vol. 1/2 (2009), pp. 56-59
-
+* [Graves, S. et al (2009) The R Journal. vol. 1/2:56-59](https://journal.r-project.org/archive/2009/RJ-2009-017/index.html)
 
 ## Shiny
 * [Shiny official site](https://shiny.rstudio.com/)
