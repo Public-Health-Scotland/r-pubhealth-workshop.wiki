@@ -9,6 +9,7 @@
 * [ONS Age-standardized rates template](http://www.ons.gov.uk/ons/guide-method/user-guidance/health-and-life-events/age-standardised-mortality-rate-calculation-template-using-the-2013-esp.xls)
 * [NRS Vital Events Reference Tables 2012](https://www.nrscotland.gov.uk/statistics-and-data/statistics/statistics-by-theme/vital-events/general-publications/vital-events-reference-tables/2012/section-5-deaths)
 * [NRS Population Estimates, Time Series Data](https://www.nrscotland.gov.uk/statistics-and-data/statistics/statistics-by-theme/population/population-estimates/mid-year-population-estimates/population-estimates-time-series-data)
+* [Standard populations](https://www.opendata.nhs.scot/dataset/standard-populations)
 
 ## Open data on health in Scotland
 * [Scottish Government open data platform](https://statistics.gov.scot/home)
@@ -32,8 +33,10 @@
 * [Shiny tips & tricks for improving your apps and solving common problems ](http://deanattali.com/blog/advanced-shiny-tips/)
 * [Principles of reactivity](https://cdn.rawgit.com/rstudio/reactivity-tutorial/master/slides.html#/welcome)
 * [Best practices for Shiny apps development ](https://jasdumas.github.io/2016-05-14-best-practices-for-shiny-dev/)
+* [Smith & Schneider: Making health economic models Shiny: A tutorial](https://wellcomeopenresearch.org/articles/5-69)
 
 ### Extra packages for Shiny
+* [Shiny Dashboard](https://rstudio.github.io/shinydashboard/)
 * [Shinythemes - styles for apps](https://rstudio.github.io/shinythemes/)
 * [Shinyalert - for popups ](https://cran.r-project.org/web/packages/shinyalert/vignettes/shinyalert.html)
 * [shinyjs: perform common JavaScript operations in Shiny apps using plain R code ](http://deanattali.com/2015/04/23/shinyjs-r-package/)
